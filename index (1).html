@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Devita Sari | RPL</title>
+<meta name="description" content="Portofolio Devita Sari, siswa Rekayasa Perangkat Lunak SMKN 1 Semparuk.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--biru-tua:#173f73;--biru:#65b5e9;--biru-muda:#c9eafa;--biru-pastel:#eaf7ff;--putih:#fff;--teks:#26384f;--abu:#68798d;--garis:#dcebf4}
+body{font-family:"DM Sans",sans-serif;color:var(--teks);background:radial-gradient(circle at 10% 10%,rgba(201,234,250,.8),transparent 25%),#f8fcff;line-height:1.7;overflow-x:hidden}
+a{text-decoration:none}.container{width:90%;max-width:1100px;margin:auto}
+header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(255,255,255,.85);backdrop-filter:blur(15px);border-bottom:1px solid var(--garis)}
+nav{width:90%;max-width:1100px;height:75px;margin:auto;display:flex;align-items:center;justify-content:space-between}
+.logo{color:var(--biru-tua);font-size:22px;font-weight:700}.logo span{color:var(--biru)}
+.nav-menu{display:flex;gap:27px;list-style:none}.nav-menu a{color:#52667d;font-size:14px;font-weight:600;transition:.3s}.nav-menu a:hover{color:var(--biru)}
+.menu-button{display:none;background:none;border:0;color:var(--biru-tua);font-size:28px;cursor:pointer}
+
+.hero{min-height:100vh;padding-top:120px;display:flex;align-items:center}
+.hero-wrapper{width:90%;max-width:1100px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.label{display:inline-block;padding:8px 17px;border-radius:50px;background:var(--biru-pastel);color:var(--biru-tua);font-size:13px;font-weight:700;margin-bottom:20px}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(45px,7vw,78px);line-height:1.05;color:var(--biru-tua);margin-bottom:20px}.hero h1 span{color:var(--biru)}
+.hero p{max-width:620px;color:var(--abu);font-size:17px}.hero p strong{color:var(--biru-tua)}
+.tombol{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 22px;border-radius:13px;font-weight:700;transition:.3s}
+.btn-utama{background:var(--biru-tua);color:white;box-shadow:0 12px 30px rgba(23,63,115,.2)}.btn-utama:hover{transform:translateY(-4px)}
+.btn-kedua{background:white;color:var(--biru-tua);border:1px solid var(--garis)}.btn-kedua:hover{background:var(--biru-pastel);transform:translateY(-4px)}
+
+.foto-area{display:flex;justify-content:center;position:relative}.foto-kartu{width:350px;height:440px;padding:10px;background:linear-gradient(145deg,#fff,var(--biru-muda));border-radius:40% 40% 25% 25%;transform:rotate(2deg);box-shadow:0 25px 60px rgba(40,100,150,.18)}
+.foto-kartu img{width:100%;height:100%;object-fit:cover;border-radius:36% 36% 22% 22%}
+.hiasan{position:absolute;padding:12px 17px;background:#fff;border-radius:15px;color:var(--biru-tua);font-size:13px;font-weight:700;box-shadow:0 15px 35px rgba(30,80,120,.15);animation:melayang 4s infinite ease-in-out}
+.hiasan-satu{left:0;top:40px}.hiasan-dua{right:0;bottom:40px;animation-delay:1s}
+@keyframes melayang{50%{transform:translateY(-10px)}}
+
+section{padding:100px 0}.judul-section{margin-bottom:45px}.nomor{color:var(--biru);font-size:13px;font-weight:800;letter-spacing:2px}
+.judul-section h2{font-family:"Playfair Display",serif;color:var(--biru-tua);font-size:44px;line-height:1.2;margin:8px 0}.judul-section p{color:var(--abu);max-width:650px}
+
+.tentang-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}.kartu{padding:30px;background:#fff;border:1px solid var(--garis);border-radius:25px;box-shadow:0 15px 40px rgba(30,80,120,.06)}
+.kartu-kutipan{background:linear-gradient(145deg,#fff,var(--biru-pastel))}.kartu-kutipan h3{font-family:"Playfair Display",serif;color:var(--biru-tua);font-size:28px;line-height:1.4;margin-bottom:15px}.kartu p{color:var(--abu)}
+.data-diri{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.data{padding:16px;border-radius:15px;background:#f9fdff;border:1px solid var(--garis)}.data small{display:block;color:var(--abu)}.data strong{color:var(--biru-tua)}
+
+.keahlian-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.keahlian{padding:25px;background:#fff;border-radius:22px;border:1px solid var(--garis);transition:.3s}.keahlian:hover{transform:translateY(-8px);box-shadow:0 20px 45px rgba(40,100,150,.12)}
+.ikon{width:50px;height:50px;display:grid;place-items:center;border-radius:15px;background:var(--biru-pastel);color:var(--biru-tua);font-weight:800;margin-bottom:15px}.keahlian h3{color:var(--biru-tua);margin-bottom:5px}.keahlian p{color:var(--abu);font-size:14px}
+
+.proyek-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.proyek{min-height:270px;padding:28px;border-radius:25px;background:linear-gradient(145deg,#fff,#edf8ff);border:1px solid var(--garis);transition:.3s}.proyek:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(40,100,150,.12)}
+.proyek-nomor{color:var(--biru);font-size:13px;font-weight:800}.proyek h3{color:var(--biru-tua);margin-top:35px;margin-bottom:10px}.proyek p{color:var(--abu);font-size:14px}.tag{display:inline-block;margin-top:20px;padding:7px 12px;border-radius:50px;background:var(--biru-pastel);color:var(--biru-tua);font-size:11px;font-weight:700}
+
+.timeline{max-width:750px}.timeline-item{position:relative;padding-left:35px;margin-bottom:35px}.timeline-item::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:var(--biru);box-shadow:0 0 0 4px var(--biru-muda)}
+.timeline-item span{color:var(--biru);font-size:13px;font-weight:700}.timeline-item h3{color:var(--biru-tua);margin-top:3px}.timeline-item p{color:var(--abu)}
+.pengalaman{margin-top:40px;padding:35px;border-radius:25px;background:linear-gradient(135deg,var(--biru-tua),#2d70aa);color:#fff;box-shadow:0 20px 50px rgba(23,63,115,.18)}
+.pengalaman-label{color:var(--biru-muda);font-size:13px;font-weight:800;letter-spacing:1px}.pengalaman h3{font-size:23px;margin:8px 0 15px}.pengalaman ul{padding-left:20px;color:#e2f3ff}
+
+.kontak{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:50px;border-radius:30px;background:linear-gradient(135deg,var(--biru-tua),#2d70aa);color:#fff;box-shadow:0 25px 60px rgba(22,59,112,.2)}
+.kontak-label{color:var(--biru-muda);font-size:13px;font-weight:800;letter-spacing:2px}.kontak h2{font-family:"Playfair Display",serif;font-size:42px;line-height:1.2;margin:8px 0}.kontak p{color:#dcefff}
+.kontak-list{display:grid;gap:12px}.kontak-list a{padding:14px;border-radius:12px;background:rgba(255,255,255,.1);color:#fff;transition:.3s}.kontak-list a:hover{background:rgba(255,255,255,.2)}
+footer{padding:30px;text-align:center;color:var(--abu);font-size:13px}
+
+.muncul{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.muncul.tampil{opacity:1;transform:translateY(0)}
+
+@media(max-width:900px){
+.hero-wrapper,.tentang-grid,.kontak{grid-template-columns:1fr}.hero{text-align:center}.hero p{margin-left:auto;margin-right:auto}.tombol{justify-content:center}.foto-area{margin-top:30px}
+.keahlian-grid{grid-template-columns:repeat(2,1fr)}.proyek-grid{grid-template-columns:repeat(2,1fr)}.kontak{text-align:center}
+}
+@media(max-width:600px){
+.nav-menu{display:none;position:absolute;top:75px;left:0;width:100%;padding:20px;background:#fff;flex-direction:column;text-align:center}.nav-menu.aktif{display:flex}.menu-button{display:block}
+.keahlian-grid,.proyek-grid,.data-diri{grid-template-columns:1fr}.foto-kartu{width:290px;height:370px}.judul-section h2{font-size:35px}.kontak{padding:30px 20px}.kontak h2{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#beranda" class="logo">DEVITA<span>.</span>RPL</a>
+<button class="menu-button" id="menuButton">☰</button>
+
+<ul class="nav-menu" id="navMenu">
+<li><a href="#beranda">Beranda</a></li>
+<li><a href="#tentang">Tentang Saya</a></li>
+<li><a href="#keahlian">Keahlian</a></li>
+<li><a href="#proyek">Proyek</a></li>
+<li><a href="#pendidikan">Pendidikan</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+
+<section class="hero" id="beranda">
+<div class="hero-wrapper">
+
+<div class="muncul">
+<div class="label">💻 Pelajar Rekayasa Perangkat Lunak</div>
+
+<h1>Halo, saya <span>Devita Sari.</span></h1>
+
+<p>
+Saya adalah siswa kelas XII <strong>Rekayasa Perangkat Lunak (RPL)</strong>
+di <strong>SMKN 1 Semparuk</strong>. Saya memiliki ketertarikan pada
+dunia teknologi, pembuatan website, desain dan pengembangan aplikasi.
+</p>
+
+<div class="tombol">
+<a href="#proyek" class="btn btn-utama">Lihat Proyek</a>
+<a href="#kontak" class="btn btn-kedua">Hubungi Saya</a>
+</div>
+</div>
+
+<div class="foto-area muncul">
+<div class="foto-kartu">
+<img src="profile.jpg" alt="Foto Devita Sari">
+</div>
+<div class="hiasan hiasan-satu">💻 Siswa RPL</div>
+<div class="hiasan hiasan-dua">✨ Terus Berkembang</div>
+</div>
+
+</div>
+</section>
+
+<section id="tentang">
+<div class="container">
+<div class="judul-section muncul">
+<div class="nomor">01 — TENTANG SAYA</div>
+<h2>Mengenal saya lebih dekat.</h2>
+<p>
+Saya adalah seorang pelajar yang sedang menempuh pendidikan di bidang
+Rekayasa Perangkat Lunak dan terus mengembangkan kemampuan di dunia teknologi.
+</p>
+</div>
+
+<div class="tentang-grid">
+<div class="kartu kartu-kutipan muncul">
+<h3>Belajar. Berkarya. Berkembang.</h3>
+<p>
+Saya percaya bahwa setiap kemampuan dimulai dari kemauan untuk belajar.
+Saya ingin terus mencoba hal baru dan menghasilkan karya yang bermanfaat.
+</p>
+</div>
+
+<div class="kartu muncul">
+<div class="data-diri">
+<div class="data"><small>Nama</small><strong>Devita Sari</strong></div>
+<div class="data"><small>Status</small><strong>Pelajar</strong></div>
+<div class="data"><small>Sekolah</small><strong>SMKN 1 Semparuk</strong></div>
+<div class="data"><small>Jurusan</small><strong>Rekayasa Perangkat Lunak</strong></div>
+<div class="data"><small>Kelas</small><strong>XII</strong></div>
+<div class="data"><small>Domisili</small><strong>Semparuk, Sambas</strong></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="keahlian">
+<div class="container">
+<div class="judul-section muncul">
+<div class="nomor">02 — KEAHLIAN</div>
+<h2>Hal yang sedang saya pelajari.</h2>
+<p>
+Beberapa kemampuan yang saya pelajari selama menempuh pendidikan di jurusan RPL.
+</p>
+</div>
+
+<div class="keahlian-grid">
+<div class="keahlian muncul"><div class="ikon">&lt;/&gt;</div><h3>HTML & CSS</h3><p>Membuat struktur dan tampilan website yang menarik dan responsif.</p></div>
+<div class="keahlian muncul"><div class="ikon">JS</div><h3>JavaScript</h3><p>Membuat website menjadi lebih interaktif dan dinamis.</p></div>
+<div class="keahlian muncul"><div class="ikon">DB</div><h3>Basis Data</h3><p>Mempelajari pengelolaan dan perancangan basis data.</p></div>
+<div class="keahlian muncul"><div class="ikon">UI</div><h3>Desain Antarmuka</h3><p>Membuat tampilan website yang rapi, menarik dan mudah digunakan.</p></div>
+</div>
+</div>
+</section>
+
+<section id="proyek">
+<div class="container">
+<div class="judul-section muncul">
+<div class="nomor">03 — PROYEK</div>
+<h2>Karya dan proyek saya.</h2>
+<p>
+Beberapa contoh proyek yang dapat dikembangkan sebagai bagian dari perjalanan saya di jurusan RPL.
+</p>
+</div>
+
+<div class="proyek-grid">
+<div class="proyek muncul"><div class="proyek-nomor">PROYEK 01</div><h3>Website Sekolah</h3><p>Website informasi sekolah dengan tampilan modern, sederhana dan mudah digunakan.</p><div class="tag">HTML • CSS • JavaScript</div></div>
+<div class="proyek muncul"><div class="proyek-nomor">PROYEK 02</div><h3>Sistem Data</h3><p>Sistem pengelolaan data sederhana untuk mempelajari proses tambah, ubah, hapus dan tampil data.</p><div class="tag">PHP • MySQL</div></div>
+<div class="proyek muncul"><div class="proyek-nomor">PROYEK 03</div><h3>Desain Website</h3><p>Membuat rancangan tampilan website dengan memperhatikan warna, tata letak dan kenyamanan pengguna.</p><div class="tag">Desain • UI/UX</div></div>
+</div>
+</div>
+</section>
+
+<section id="pendidikan">
+<div class="container">
+<div class="judul-section muncul">
+<div class="nomor">04 — PENDIDIKAN & PENGALAMAN</div>
+<h2>Perjalanan pendidikan saya.</h2>
+</div>
+
+<div class="timeline">
+<div class="timeline-item muncul"><span>2024 — 2027</span><h3>SMKN 1 Semparuk</h3><p>Rekayasa Perangkat Lunak (RPL)</p></div>
+<div class="timeline-item muncul"><span>2021 — 2024</span><h3>MTsN 2 Sambas</h3><p>Pendidikan menengah pertama.</p></div>
+</div>
+
+<div class="pengalaman muncul">
+<div class="pengalaman-label">PENGALAMAN PRAKTIK KERJA LAPANGAN</div>
+<h3>Dinas Pendidikan dan Kebudayaan Kota Singkawang</h3>
+<ul>
+<li>Membuat desain visual</li>
+<li>Membuat konten media sosial</li>
+<li>Mengelola log surat masuk dan keluar</li>
+<li>Membantu pencetakan dan penggandaan dokumen</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="kontak">
+<div class="container">
+<div class="kontak muncul">
+<div>
+<div class="kontak-label">05 — KONTAK</div>
+<h2>Mari terhubung dengan saya.</h2>
+<p>
+Jika ingin berdiskusi mengenai teknologi, proyek atau sekadar ingin menyapa,
+silakan hubungi saya.
+</p>
+</div>
+
+<div class="kontak-list">
+<a href="mailto:sdevita510@email.com">✉️ sdevita510@email.com</a>
+<a href="tel:+85696716520">📱 +856-9671-6520</a>
+<a href="#" onclick="alert('Alamat: Jl. Sepinggan Gelik, RT 021/RW 007, Semparuk, Sambas, Kalimantan Barat');return false;">📍 Lihat Alamat</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© <span id="tahun"></span> Devita Sari • Portofolio RPL • SMKN 1 Semparuk</p>
+</footer>
+
+<script>
+const tombolMenu=document.getElementById("menuButton");
+const menu=document.getElementById("navMenu");
+
+tombolMenu.addEventListener("click",()=>menu.classList.toggle("aktif"));
+
+document.querySelectorAll(".nav-menu a").forEach(link=>{
+link.addEventListener("click",()=>menu.classList.remove("aktif"));
+});
+
+const pengamat=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting) entry.target.classList.add("tampil");
+});
+},{threshold:.15});
+
+document.querySelectorAll(".muncul").forEach(elemen=>pengamat.observe(elemen));
+
+document.getElementById("tahun").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
